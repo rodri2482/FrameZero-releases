@@ -1,7 +1,7 @@
 {
-    "versionName":  "1.1",
-    "versionCode":  3,
+    "versionName":  "1.0",
+    "versionCode":  2,
     "forceUpdate":  true,
-    "changelog":  "Force update live test: performance improvements and bug fixes.",
+    "changelog":  "FrameZero v1.0 - Unified Movies, TV \u0026 Anime with automatic force-update support.",
     "downloadUrl":  "https://github.com/rodri2482/FrameZero-releases/releases/latest/download/FrameZero.apk"
 }
